@@ -1,15 +1,15 @@
 {
  "COLTRIMS_Laser": {
-  "version": "6.1.1",
+  "version": "6.1.2",
   "changes": [
-   "All calculations use the exact mass of the ion (H⁺ 1.0073, H₂⁺ 2.0151, CH₃⁺ 15.0229); the boxes show the rounded mass, the \"i\" beside them the masses in use",
-   "One t0 and one field now fit all channels of a run: KER against cos θ is no longer tilted for H⁺ and H₂⁺ because of rounded masses",
-   "Profiles of older versions: check t0 and Es once (Psum_z centred at 0), because they were found with rounded masses",
-   "With a molecule typed on \"TOF fit\", its own fragments are named before those of the residual gas (CH₄: 14 = CH₂⁺)"
+   "Loading other files frees the memory of the files that are no longer in the list first, so that large files fit one after the other",
+   "An error while loading is shown with its reason (before, the old file simply stayed in \"Files used in the analysis\"); errors are also written to error_log.txt in the settings folder",
+   "Tab 1 tells when files of the list are not loaded yet",
+   "Undo (Ctrl+Z) of a step that changed the data refreshes all tabs again"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.1/COLTRIMS_Laser_Setup_v6.1.1.exe",
-  "size": 63558517,
-  "sha256": "420b0e2fd9c5e76c9c475f1e3cb4436467deb82230e7e9620cfd2b04b163243f"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.2/COLTRIMS_Laser_Setup_v6.1.2.exe",
+  "size": 63572943,
+  "sha256": "4b4dcdfd8e3f717e061ccf4d9d4a80510b58a22b995d4874afd68a50d6583868"
  },
  "COLTRIMS_Ion": {
   "version": "1.21.0",
