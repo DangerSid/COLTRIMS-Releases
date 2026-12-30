@@ -10,5 +10,16 @@
   "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.0/COLTRIMS_Laser_Setup_v6.1.0.exe",
   "size": 63599706,
   "sha256": "69fa4087238cdb6f1ebad9a908790c1da26fe205deede68e53f271814d965cd4"
+ },
+ "COLTRIMS_Ion": {
+  "version": "1.21.0",
+  "changes": [
+   "One public Setup for new users and updates. Tab 1 is free; all other tabs open with a personal license code, asked only once",
+   "License numbers of v1.20.0 and older do not work any more: please ask for a license file",
+   "The program tells you when a new version is online and updates itself (\"Update now\"); Settings can switch this off"
+  ],
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.21.0/COLTRIMS_Ion_Setup_v1.21.0.exe",
+  "size": 61898606,
+  "sha256": "51f2d14a0d258cc671ff3be6ae259ac21fab23b7d9c79d0cca9be9dec1ed56a8"
  }
 }
