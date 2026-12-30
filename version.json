@@ -1,0 +1,14 @@
+{
+ "COLTRIMS_Laser": {
+  "version": "6.1.0",
+  "changes": [
+   "One installer for everybody: Tab 1 (Load Data) is free, the other tabs open with a license code",
+   "New license codes: asked once inside the program, kept after an update. License numbers of older versions no longer work; ask for a new code",
+   "The same Setup file updates an installed program, there is no separate Update file any more",
+   "The program closes with a message if its files were changed; Setup repairs it"
+  ],
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.0/COLTRIMS_Laser_Setup_v6.1.0.exe",
+  "size": 63599706,
+  "sha256": "69fa4087238cdb6f1ebad9a908790c1da26fe205deede68e53f271814d965cd4"
+ }
+}
