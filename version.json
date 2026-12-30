@@ -12,14 +12,13 @@
   "sha256": "826dfe65ba8ec73fab7eeb23e11ff782ce209aa81d955a1c78c126edc6766633"
  },
  "COLTRIMS_Ion": {
-  "version": "1.21.0",
+  "version": "1.21.1",
   "changes": [
-   "One public Setup for new users and updates. Tab 1 is free; all other tabs open with a personal license code, asked only once",
-   "License numbers of v1.20.0 and older do not work any more: please ask for a license file",
-   "The program tells you when a new version is online and updates itself (\"Update now\"); Settings can switch this off"
+   "New Help: every option of every tab explained in a few lines, with sketches, links and look-up pages (problems, keys and mouse, formulas, units and limits, words)",
+   "Search finds options first; \"All options, A to Z\" lists all of them; F1 opens the page of the open tab"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.21.0/COLTRIMS_Ion_Setup_v1.21.0.exe",
-  "size": 61898606,
-  "sha256": "51f2d14a0d258cc671ff3be6ae259ac21fab23b7d9c79d0cca9be9dec1ed56a8"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.21.1/COLTRIMS_Ion_Setup_v1.21.1.exe",
+  "size": 61918583,
+  "sha256": "999baf5c5188fe1d754ba3582a1fc10c0864dbccdebd3d348dbd8b2abbcb1fc5"
  }
 }
