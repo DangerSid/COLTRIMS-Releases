@@ -1,15 +1,14 @@
 {
  "COLTRIMS_Laser": {
-  "version": "6.1.2",
+  "version": "6.1.3",
   "changes": [
-   "Loading other files frees the memory of the files that are no longer in the list first, so that large files fit one after the other",
-   "An error while loading is shown with its reason (before, the old file simply stayed in \"Files used in the analysis\"); errors are also written to error_log.txt in the settings folder",
-   "Tab 1 tells when files of the list are not loaded yet",
-   "Undo (Ctrl+Z) of a step that changed the data refreshes all tabs again"
+   "Profiles hold only x0, y0, t0, v_jet and the AOI; applying one no longer changes the field, the masses or anything else",
+   "Choosing a profile in the list only shows its values, \"Apply profile\" uses them",
+   "Profiles of older versions still open; only these values of them are used"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.2/COLTRIMS_Laser_Setup_v6.1.2.exe",
-  "size": 63572943,
-  "sha256": "4b4dcdfd8e3f717e061ccf4d9d4a80510b58a22b995d4874afd68a50d6583868"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.3/COLTRIMS_Laser_Setup_v6.1.3.exe",
+  "size": 63592026,
+  "sha256": "852722f0af2178f9002640cbe8558d10953d34628380d1fff74c0d61a3cd3b79"
  },
  "COLTRIMS_Ion": {
   "version": "1.21.0",
