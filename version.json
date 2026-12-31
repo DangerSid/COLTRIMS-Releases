@@ -10,23 +10,12 @@
   "sha256": "3e2ebae3045a5aa12ff9150771d66981daaeb5b87b522d112d033fe68773e88d"
  },
  "COLTRIMS_Ion": {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "changes": [
-   "Tab 2: the pages are called \"Manual\" and \"Auto find\". \"Auto find\" shows the ions of the selected channel in inactive boxes: name, mass, charge, TOF centre in use and calculated one",
-   "Tab 3, KER vs |Psum|: a box is dragged on the map instead of a band, so the gate limits |Psum| and KER together. New entries \"KER min\" and \"KER max\" (empty = no limit). 2-, 3- and 4-body",
-   "Tab 2, \"Auto find\": names above and right of the map, their lines never cross. After a zoom only the channels on show have names, and the map gets finer cells. Colour bar at the far right",
-   "Tab 2, \"Auto find\": single atoms with 2 and 3 charges (C2+, F2+, N3+ ...) and with the tick \"Residual gas too\" channels of N2, O2 and H2O are found. A channel may lie up to 4 ns per ion beside its calculated place; selecting it fills in the TOF offset",
-   "Tab 2, \"Auto find\": the search first shows only the number of channels. Then the 1st ion is chosen, beside it \"all\", \"complete\" or \"neutral\", and only these channels are listed and drawn. Masses typed on \"Manual\" are not used or shown there; the boxes of the ions are blank without a selected channel; \"TOF centre\" can be typed there too. The map keeps its full range",
-   "Tab 2, \"Auto find\": every merged channel is yellow, complete ones too: more than 20 % of the channel events in its box belong to other channels, or less than 25 % of all events there are its own",
-   "Tab 2, \"Auto find\": smooth zoom. Lines follow their boxes, the finer map is counted in the background, and the pointer no longer turns into the \"busy\" circle during short drawings (all plots)",
-   "Tab 2: \"2-, 3-, 4-body\" wrap to the width of the control panel. Shift + wheel, or the wheel over the lower scroll bar, moves a narrow control panel sideways",
-   "Tab 2, 3- and 4-body: one map, the first ion against the rest (the maps of ion 2, 3, 4 against the rest are no longer drawn); \"Swap X and Y axes\" stays. \"TOF 1D\" is a tick box, off at the start",
-   "Tab 2: one box \"Bins of the 2D maps\" for all 2D maps of the tab. 2D maps have no upper limit of 2,000 bins any more",
-   "Tab 2: no \"1-body\" button; 1-body events are on the page \"TOF fit\"",
-   "All tabs: an arrow beside every section title collapses the section. Its values and gates stay in use. \"Save tab as default\" keeps the collapsed sections"
+   "Tab 2: the page \"Manual\" shows its own plot, without the boxes and names of \"Auto find\"; back on \"Auto find\" they appear again"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.0/COLTRIMS_Ion_Setup_v2.0.0.exe",
-  "size": 61957033,
-  "sha256": "62d78c94bcf5540251184daf33e41416167fd98a4ce018e91c12abd38e22794b"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.1/COLTRIMS_Ion_Setup_v2.0.1.exe",
+  "size": 61957409,
+  "sha256": "200a6d13898c791a47001d8c482c9292960a02272cdf6d7bd3ed904d056e395a"
  }
 }
