@@ -12,13 +12,14 @@
   "sha256": "826dfe65ba8ec73fab7eeb23e11ff782ce209aa81d955a1c78c126edc6766633"
  },
  "COLTRIMS_Ion": {
-  "version": "1.23.0",
+  "version": "1.24.0",
   "changes": [
-   "3- and 4-body maps: the calculated line and its ROI always stand where masses, charges, TOF cut and spectrometer put them. Before, \"Compute AOI\" could move the line to the densest events by itself, whatever ions were typed",
-   "\"P offset\" is a constant momentum on the body of the y axis only (sum of p_z = offset); it no longer changes the momentum ratio"
+   "Tab 2, \"Find channels\" beside the mass boxes: searches all 2-, 3- or 4-body channels of the molecule, complete or with a neutral, without typed masses. The map shows a box, an arrow and the name of each channel (red: complete, blue: with a neutral, yellow: weaker and merged) with the estimated number of events",
+   "A click on a channel fills in masses, charges and neutral, shows only this channel on the maps and makes its ROI",
+   "Tab 2 is called \"Coincidence Channels\" now"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.23.0/COLTRIMS_Ion_Setup_v1.23.0.exe",
-  "size": 61912485,
-  "sha256": "dfaa88dabaa90a9c94726aee8e36b8c320e5a062769de2b3c627b180b836ac06"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.24.0/COLTRIMS_Ion_Setup_v1.24.0.exe",
+  "size": 61936236,
+  "sha256": "e1f54294da49a0fe5568c32a337b162daf3a0bc1860407d1c108f0f26c447666"
  }
 }
