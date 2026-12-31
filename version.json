@@ -1,15 +1,23 @@
 {
  "COLTRIMS_Laser": {
-  "version": "6.1.4",
+  "version": "6.2.0",
   "changes": [
-   "New Help: every option in one to three lines, drawings, calibration step by step, links between the pages",
-   "Look-up pages: problem and solution, keys and mouse, units and formulas, largest numbers of bins, words, files, all options from A to Z",
-   "F1 opens the page of the open tab; the search lists the options first",
-   "No change of the analysis"
+   "Tab 2 is now \"Coincidence Channels\" with the pages \"Manual\" and \"Auto find\": the program searches all break-up channels of the molecule, marks them on the map in colours (lines never cross, names follow the zoom), and a click selects one with its name, mass, charge and TOF centres. Residual gas only if ticked. The search starts when the molecule is typed and shows the number of channels; then choose the 1st ion and complete or neutral. The map keeps its whole range; after a zoom its bins get fin",
+   "3- and 4-body: only the map \"first ion vs the rest\" is drawn (axes can be swapped); \"TOF 1D\" is a tick, off from the start; no 1-body button",
+   "Titles and axis names are no longer cut off when a tab is opened for the first time",
+   "Windows 11 light is the default theme; a theme you saved yourself is kept",
+   "2-body map: 0 to 6000 ns on both axes; zooming out or \"Plot settings...\" shows later ions. Whole maps get finer bins after a zoom",
+   "2D maps with up to 10,000 bins per axis (before 2,000)",
+   "The 2-, 3-, 4-body buttons wrap to the width of the control panel; a tilt wheel, a sideways swipe or Shift + wheel moves a panel sideways",
+   "An arrow behind the heading of every section folds it; folded sections stay in use",
+   "Tab 2: \"Bins per axis (all maps)\" stands below the choice of 2-, 3-, 4-body and holds for every 2D map of the tab",
+   "Tab 3, \"Auto optimization\": x0, y0, t0 (and the field Es, if ticked) from two or more complete channels at once, by Psum = 0 and KER vs cos theta without tilt. \"Apply\" fills the boxes and goes back to Tab 2",
+   "The profile box is also on Tab 2",
+   "KER vs |Psum|: a box gate (|Psum| and KER) instead of a window in |Psum| only"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.1.4/COLTRIMS_Laser_Setup_v6.1.4.exe",
-  "size": 63606866,
-  "sha256": "826dfe65ba8ec73fab7eeb23e11ff782ce209aa81d955a1c78c126edc6766633"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.2.0/COLTRIMS_Laser_Setup_v6.2.0.exe",
+  "size": 63675829,
+  "sha256": "cd61f9090ad2d16d2eb1538f476818e9497b84a8a474ae878537d565f2a25ae1"
  },
  "COLTRIMS_Ion": {
   "version": "2.0.0",
