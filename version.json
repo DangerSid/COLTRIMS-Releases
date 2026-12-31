@@ -12,13 +12,14 @@
   "sha256": "826dfe65ba8ec73fab7eeb23e11ff782ce209aa81d955a1c78c126edc6766633"
  },
  "COLTRIMS_Ion": {
-  "version": "1.21.1",
+  "version": "1.22.0",
   "changes": [
-   "New Help: every option of every tab explained in a few lines, with sketches, links and look-up pages (problems, keys and mouse, formulas, units and limits, words)",
-   "Search finds options first; \"All options, A to Z\" lists all of them; F1 opens the page of the open tab"
+   "Coincidence tab: \"T-offset (for px, py)\" stands below the TOF cut with a tick (on by default) and is also used with typed or measured TOF centres",
+   "\"Edge level (%)\" stands beside \"TOF centres\"",
+   "p_z method \"Es, Ed, D regions\" always takes T0 from the TOF cut; typed or measured TOF centres are for \"Linear\" only"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.21.1/COLTRIMS_Ion_Setup_v1.21.1.exe",
-  "size": 61918583,
-  "sha256": "999baf5c5188fe1d754ba3582a1fc10c0864dbccdebd3d348dbd8b2abbcb1fc5"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.22.0/COLTRIMS_Ion_Setup_v1.22.0.exe",
+  "size": 61922146,
+  "sha256": "b01f884f384f0a58c9ea343ba9f8c899bf26a8a3c67f5915a4814000abad8786"
  }
 }
