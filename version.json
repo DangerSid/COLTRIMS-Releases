@@ -12,14 +12,13 @@
   "sha256": "826dfe65ba8ec73fab7eeb23e11ff782ce209aa81d955a1c78c126edc6766633"
  },
  "COLTRIMS_Ion": {
-  "version": "1.22.0",
+  "version": "1.23.0",
   "changes": [
-   "Coincidence tab: \"T-offset (for px, py)\" stands below the TOF cut with a tick (on by default) and is also used with typed or measured TOF centres",
-   "\"Edge level (%)\" stands beside \"TOF centres\"",
-   "p_z method \"Es, Ed, D regions\" always takes T0 from the TOF cut; typed or measured TOF centres are for \"Linear\" only"
+   "3- and 4-body maps: the calculated line and its ROI always stand where masses, charges, TOF cut and spectrometer put them. Before, \"Compute AOI\" could move the line to the densest events by itself, whatever ions were typed",
+   "\"P offset\" is a constant momentum on the body of the y axis only (sum of p_z = offset); it no longer changes the momentum ratio"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.22.0/COLTRIMS_Ion_Setup_v1.22.0.exe",
-  "size": 61922146,
-  "sha256": "b01f884f384f0a58c9ea343ba9f8c899bf26a8a3c67f5915a4814000abad8786"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v1.23.0/COLTRIMS_Ion_Setup_v1.23.0.exe",
+  "size": 61912485,
+  "sha256": "dfaa88dabaa90a9c94726aee8e36b8c320e5a062769de2b3c627b180b836ac06"
  }
 }
