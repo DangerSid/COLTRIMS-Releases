@@ -15,12 +15,16 @@
   "sha256": "2603c4def61b12bd34ea940c527a8b34cde6e238388c672bc8c86b3a3043c56d"
  },
  "COLTRIMS_Ion": {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "changes": [
-   "Tab 2: the page \"Manual\" shows its own plot, without the boxes and names of \"Auto find\"; back on \"Auto find\" they appear again"
+   "Tab 2, 2-, 3- and 4-body: the Delete key (or Esc) removes the ROI, pressed again the AOI box. Before, the box of 3- and 4-body events stayed after \"Apply ROI\"",
+   "Tab 2, \"Auto find\": \"Delete channel\" takes a wrongly found channel out of the list and the plot (also Delete key or right click); \"Restore deleted\" brings it back",
+   "Tab 2: after a zoom every coincidence map gets finer cells, as many as in \"Bins of the 2D maps\"",
+   "Tab 1: the button to choose the data files is now named \"Load .txt file(s)...\"",
+   "Tab 2: the text about a channel disappears when \"Manual\" is opened"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.1/COLTRIMS_Ion_Setup_v2.0.1.exe",
-  "size": 61957409,
-  "sha256": "200a6d13898c791a47001d8c482c9292960a02272cdf6d7bd3ed904d056e395a"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.2/COLTRIMS_Ion_Setup_v2.0.2.exe",
+  "size": 61964439,
+  "sha256": "62adb7ddea8f937fe0b04e66441d6abf6ea53e7a3543c689d26542ee8744104c"
  }
 }
