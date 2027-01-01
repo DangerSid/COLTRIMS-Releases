@@ -15,16 +15,14 @@
   "sha256": "2603c4def61b12bd34ea940c527a8b34cde6e238388c672bc8c86b3a3043c56d"
  },
  "COLTRIMS_Ion": {
-  "version": "2.0.2",
+  "version": "2.1.0",
   "changes": [
-   "Tab 2, 2-, 3- and 4-body: the Delete key (or Esc) removes the ROI, pressed again the AOI box. Before, the box of 3- and 4-body events stayed after \"Apply ROI\"",
-   "Tab 2, \"Auto find\": \"Delete channel\" takes a wrongly found channel out of the list and the plot (also Delete key or right click); \"Restore deleted\" brings it back",
-   "Tab 2: after a zoom every coincidence map gets finer cells, as many as in \"Bins of the 2D maps\"",
-   "Tab 1: the button to choose the data files is now named \"Load .txt file(s)...\"",
-   "Tab 2: the text about a channel disappears when \"Manual\" is opened"
+   "Tab 1, \"Recoil ions\": time, X and Y offset for each file (dT, dX, dY), added to every ion of the file in all tabs",
+   "Tab 1, \"Recoil ions\": \"Align X, Y peaks to file\" lays the X and Y peaks of all files on those of the 3rd file (the number can be changed)",
+   "Tab 1, \"Projectile\": the images are aligned to the 3rd file instead of the first (the number can be changed)"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.2/COLTRIMS_Ion_Setup_v2.0.2.exe",
-  "size": 61964439,
-  "sha256": "62adb7ddea8f937fe0b04e66441d6abf6ea53e7a3543c689d26542ee8744104c"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.1.0/COLTRIMS_Ion_Setup_v2.1.0.exe",
+  "size": 61965212,
+  "sha256": "ee4982e43e03d4e69dbbba8e83e17cd82db8359abbb3d0e870837a5ef129cd63"
  }
 }
