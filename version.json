@@ -1,14 +1,18 @@
 {
  "COLTRIMS_Laser": {
-  "version": "6.2.1",
+  "version": "7.0.0",
   "changes": [
-   "The profile box is only on Tab 3 (Momentum Reconstruction); a profile still keeps x0, y0, t0, v_jet and the AOI of Tab 2",
-   "Auto optimization: the bins of the KER vs cos theta pictures are square, for every shape of the window",
-   "Auto find: the lines to the channel names are tilted only beside the boxes and then run straight to the names"
+   "\"Skip accidental events\" (Tab 2, 2-, 3- and 4-body): leaves out every event with an ion of a whole molecule (thin straight bands such as CH4+, H2O+, N2+, O2+) or with a fragment that has almost no momentum (|p| < 10 a.u.), and says how many were removed. Off from the start",
+   "Auto find: \"Delete channel\" (or the Delete key) removes a channel that is not real",
+   "Delete or Esc removes the ROI, then the box, on every coincidence map; before, the box of 3- and 4-body maps stayed",
+   "Whole coincidence maps show 350 to 3500 ns for one ion and 3000 ns more for every further ion of an axis",
+   "Every coincidence map is counted again after a zoom, so the bins get finer",
+   "Tab 1: the button \"Add list-mode file(s)...\" is now \"Load .txt file(s)...\"",
+   "Back on \"Manual\" the names of the channels disappear; they return on \"Auto find\""
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.2.1/COLTRIMS_Laser_Setup_v6.2.1.exe",
-  "size": 63657696,
-  "sha256": "f0c27a01a973172cabd0ab40553f50c724c8c5c1690a50c6b529178b98b8dbe7"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v7.0.0/COLTRIMS_Laser_Setup_v7.0.0.exe",
+  "size": 63689293,
+  "sha256": "2603c4def61b12bd34ea940c527a8b34cde6e238388c672bc8c86b3a3043c56d"
  },
  "COLTRIMS_Ion": {
   "version": "2.0.1",
