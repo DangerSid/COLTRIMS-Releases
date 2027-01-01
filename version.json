@@ -3,20 +3,20 @@
   "version": "6.2.1",
   "changes": [
    "The profile box is only on Tab 3 (Momentum Reconstruction); a profile still keeps x0, y0, t0, v_jet and the AOI of Tab 2",
-   "Auto optimization: the bins of the KER vs cos theta pictures are square, for every shape of the window"
+   "Auto optimization: the bins of the KER vs cos theta pictures are square, for every shape of the window",
+   "Auto find: the lines to the channel names are tilted only beside the boxes and then run straight to the names"
   ],
   "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/laser-v6.2.1/COLTRIMS_Laser_Setup_v6.2.1.exe",
-  "size": 63644543,
-  "sha256": "3e2ebae3045a5aa12ff9150771d66981daaeb5b87b522d112d033fe68773e88d"
+  "size": 63657696,
+  "sha256": "f0c27a01a973172cabd0ab40553f50c724c8c5c1690a50c6b529178b98b8dbe7"
  },
  "COLTRIMS_Ion": {
   "version": "2.0.1",
   "changes": [
-   "Tab 2: the page \"Manual\" shows its own plot, without the boxes and names of \"Auto find\"; back on \"Auto find\" they appear again",
-   "Tab 2, \"Auto find\": the line to each name is tilted only beside its box and then runs straight to the text; with very many names the tilted part is longer, so that no lines cross"
+   "Tab 2: the page \"Manual\" shows its own plot, without the boxes and names of \"Auto find\"; back on \"Auto find\" they appear again"
   ],
   "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.1/COLTRIMS_Ion_Setup_v2.0.1.exe",
-  "size": 61958427,
-  "sha256": "0934e3e1facbf2d87e1636666488ac3fc3647da75323ceaadcf5cde5b89d409e"
+  "size": 61957409,
+  "sha256": "200a6d13898c791a47001d8c482c9292960a02272cdf6d7bd3ed904d056e395a"
  }
 }
