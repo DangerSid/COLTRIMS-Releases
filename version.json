@@ -12,10 +12,11 @@
  "COLTRIMS_Ion": {
   "version": "2.0.1",
   "changes": [
-   "Tab 2: the page \"Manual\" shows its own plot, without the boxes and names of \"Auto find\"; back on \"Auto find\" they appear again"
+   "Tab 2: the page \"Manual\" shows its own plot, without the boxes and names of \"Auto find\"; back on \"Auto find\" they appear again",
+   "Tab 2, \"Auto find\": the line to each name is tilted only beside its box and then runs straight to the text; with very many names the tilted part is longer, so that no lines cross"
   ],
   "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.0.1/COLTRIMS_Ion_Setup_v2.0.1.exe",
-  "size": 61957409,
-  "sha256": "200a6d13898c791a47001d8c482c9292960a02272cdf6d7bd3ed904d056e395a"
+  "size": 61958427,
+  "sha256": "0934e3e1facbf2d87e1636666488ac3fc3647da75323ceaadcf5cde5b89d409e"
  }
 }
