@@ -15,12 +15,17 @@
   "sha256": "2603c4def61b12bd34ea940c527a8b34cde6e238388c672bc8c86b3a3043c56d"
  },
  "COLTRIMS_Ion": {
-  "version": "2.1.2",
+  "version": "3.0.0",
   "changes": [
-   "Tab 1, \"Align to file\" and \"Align X, Y peaks to file\": the chosen file always gets the shift 0, the other files are laid on its recorded position. Before, it kept a shift from an earlier alignment"
+   "New Tab 3 \"Ion Counts\": how often every ion or break-up channel comes with every projectile box. 1- to 4-body events as checkboxes, several ions and channels, each with its own tick",
+   "Ions are chosen by dragging over a peak of the TOF spectrum; mass, charge and name come from the TOF fit of Tab 2. With several events ticked, every ion has its source (1-, 2-, 3-, 4-body); the same ion can be added again for another source",
+   "Count histogram as bars or as scatter + line, with the projectile boxes or the ions and channels along x; error bars, log axis, CSV export",
+   "Tab 1, \"Projectile\": \"Get count histogram\" opens it with the boxes in use; the tab works only without a projectile filter on Tab 1, so the button switches it off and keeps the boxes",
+   "Tab 2: new page \"Projectile\" with the X, Y image and the X and Y distributions of the projectile for the channel selected on \"Coincidence\" (without projectile boxes in use on Tab 1)",
+   "\"Momentum Reconstruction\" is now Tab 4, with the pages \"Momenta\" and \"Filtered TOF spectra\" (before: a tab of its own)"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.1.2/COLTRIMS_Ion_Setup_v2.1.2.exe",
-  "size": 61966049,
-  "sha256": "9463f86d10d3947ac9e07c614e5f4ece355348e2b15acf66a15f8a477ae3444a"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v3.0.0/COLTRIMS_Ion_Setup_v3.0.0.exe",
+  "size": 61993669,
+  "sha256": "fc9422476cf623ef98071eae5984da76798ef755d78fb86a35ee986fcb04525b"
  }
 }
