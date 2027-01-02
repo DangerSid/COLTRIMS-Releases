@@ -15,14 +15,12 @@
   "sha256": "2603c4def61b12bd34ea940c527a8b34cde6e238388c672bc8c86b3a3043c56d"
  },
  "COLTRIMS_Ion": {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "changes": [
-   "Tab 1, \"Recoil ions\": time, X and Y offset for each file (dT, dX, dY), added to every ion of the file in all tabs",
-   "Tab 1, \"Recoil ions\": \"Align X, Y peaks to file\" lays the X and Y peaks of all files on those of the 3rd file (the number can be changed)",
-   "Tab 1, \"Projectile\": the images are aligned to the 3rd file instead of the first (the number can be changed)"
+   "p_z with \"Es, Ed, D regions\" now comes directly from T(p_z) = C (TOF + cut), without a TOF centre T0. Before, T0 came from a rounded formula (factor 1.02) that is 0.125 % longer, which moved p_z by a few a.u. (2 for H+, 7 for N+, 13 for 51 amu). Check the TOF cut and C again, then reconstruct. \"Linear (Es only)\", p_x and p_y are unchanged"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.1.0/COLTRIMS_Ion_Setup_v2.1.0.exe",
-  "size": 61965212,
-  "sha256": "ee4982e43e03d4e69dbbba8e83e17cd82db8359abbb3d0e870837a5ef129cd63"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.1.1/COLTRIMS_Ion_Setup_v2.1.1.exe",
+  "size": 61962787,
+  "sha256": "bc17236eb22b6c1f52df427e10a9fd2f261013637953d761aaf489db03e56d08"
  }
 }
