@@ -15,12 +15,12 @@
   "sha256": "2603c4def61b12bd34ea940c527a8b34cde6e238388c672bc8c86b3a3043c56d"
  },
  "COLTRIMS_Ion": {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "changes": [
-   "p_z with \"Es, Ed, D regions\" now comes directly from T(p_z) = C (TOF + cut), without a TOF centre T0. Before, T0 came from a rounded formula (factor 1.02) that is 0.125 % longer, which moved p_z by a few a.u. (2 for H+, 7 for N+, 13 for 51 amu). Check the TOF cut and C again, then reconstruct. \"Linear (Es only)\", p_x and p_y are unchanged"
+   "Tab 1, \"Align to file\" and \"Align X, Y peaks to file\": the chosen file always gets the shift 0, the other files are laid on its recorded position. Before, it kept a shift from an earlier alignment"
   ],
-  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.1.1/COLTRIMS_Ion_Setup_v2.1.1.exe",
-  "size": 61962787,
-  "sha256": "bc17236eb22b6c1f52df427e10a9fd2f261013637953d761aaf489db03e56d08"
+  "url": "https://github.com/DangerSid/COLTRIMS-Releases/releases/download/ion-v2.1.2/COLTRIMS_Ion_Setup_v2.1.2.exe",
+  "size": 61966049,
+  "sha256": "9463f86d10d3947ac9e07c614e5f4ece355348e2b15acf66a15f8a477ae3444a"
  }
 }
